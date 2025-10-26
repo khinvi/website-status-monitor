@@ -1,0 +1,66 @@
+No sites.json found - starting with empty site list
+Monitor initialized with sampling period: 10 seconds
+============================================================
+Website Status Monitor API
+============================================================
+Sampling Period: 10 seconds
+Uptime Interval: 3600 seconds
+
+API Endpoints:
+  GET    /         - Main interface
+  GET    /data     - Get all site data
+  GET    /status   - Get monitor status
+  GET    /sites    - List all sites
+  POST   /sites    - Add a site
+  DELETE /sites    - Remove a site
+  GET    /config   - Get configuration
+  POST   /config   - Update configuration
+  POST   /control/start - Start monitoring
+  POST   /control/stop  - Stop monitoring
+============================================================
+ * Serving Flask app 'App'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3000
+ * Running on http://192.168.86.57:3000
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [25/Oct/2025 20:22:24] "GET /data HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:22:25] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:22:27] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:22:29] "GET /data HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:22:56] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:36] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:36] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:49] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Oct/2025 20:25:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:50] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Oct/2025 20:25:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:57] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:57] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Oct/2025 20:25:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:59] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Oct/2025 20:25:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:59] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:25:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:26:00] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:26:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Oct/2025 20:27:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:27:49] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:27:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:27:51] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:27:51] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Oct/2025 20:28:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:28:00] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:28:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [25/Oct/2025 20:29:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:29:06] "GET /config HTTP/1.1" 200 -
+127.0.0.1 - - [25/Oct/2025 20:29:24] "GET /config HTTP/1.1" 200 -
